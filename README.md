@@ -1,6 +1,6 @@
 # Ordinal-Aware Deep Learning for Diabetic Retinopathy Severity Classification
 
-> A Semester 2 B.Tech research/engineering project exploring ordinal-aware deep learning for seven-stage diabetic retinopathy (DR) severity classification using retinal fundus images.
+> A Semester 2 B.Tech research/engineering project exploring ordinal-aware deep learning for seven-stage diabetic retinopathy (DR) severity classification using retinal fundus images. Not worth Publication.
 
 ---
 
